@@ -4,7 +4,7 @@ In order to ensure high-quality methods in SeuratWrappers, as well as to streaml
 
 ## Code Placement and Structure
 
-Each method and associated helper functions should be placed in a single `.R` file, including both exported and internal functions. This file should be placed in the `R/` directory and named after the method (eg. `fast_mnn.R`). Developers should not modify the `.R` files of other methods, or the `internal.R`, the latter of which is maintained by the Satija Lab for [helper functions]() that we belive would be useful. Bug fixes, however, are always welcome.
+Each method and associated helper functions should be placed in a single `.R` file, including both exported and internal functions. This file should be placed in the [`R/` directory](https://github.com/satijalab/seurat.wrappers/tree/master/R) and named after the method (eg. `fast_mnn.R`). Developers should not modify the `.R` files of other methods, or the `internal.R`, the latter of which is maintained by the Satija Lab for [helper functions]() that we belive would be useful. Bug fixes, however, are always welcome.
 
 All functions should be documented using Roxygen syntax. Internal functions should omit the `'` in the comment block (eg. `#` instead of `#'`). Please be sure to include `@author`, `@references`, and `@seealso` tags to ensure proper attribution and links back to original code.
 
