@@ -63,4 +63,4 @@ Other output formats, such as PDFs, are accepted. However, these two tend to be 
 
 ## Example Data
 
-For an example dataset, we encourage the use of one of the datasets provided by [SeuratData](https://github.com/satijalab/seurat-data). These datasets are used by Seurat for their [vignettes](https://satijalab.org/seurat/vignettes.html) and are easy to distribute to other users. Use of datasets not in SeuratData will be considered on a case-by-case basis.
+For an example dataset, we encourage the use of one of the datasets provided by [SeuratData](https://github.com/satijalab/seurat-data). These datasets are used by Seurat for their [vignettes](https://satijalab.org/seurat/vignettes.html) and are easy to distribute to other users. If none of the datasets in SeuratData are sufficient to demonstrate your tool's functionality, let us know, and you can use another publicly available dataset.
