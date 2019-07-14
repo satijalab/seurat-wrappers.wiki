@@ -1,4 +1,4 @@
-## SeuratWrappers Contribution Guide
+## Contribution Guide
  - [Home](https://github.com/satijalab/seurat-wrappers/wiki)
    - [Basic Requirements](https://github.com/satijalab/seurat.wrappers/wiki#basic-requirements)
  - [Code Guidelines](https://github.com/satijalab/seurat-wrappers/wiki/Code-Guidelines)
