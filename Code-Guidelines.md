@@ -4,11 +4,11 @@ In order to ensure high-quality methods in SeuratWrappers, as well as to streaml
 
 ## Code Placement and Structure
 
-Each method and associated helper functions should be placed in a single `.R` file, including both exported and internal functions. This file should be placed in the [`R/` directory](https://github.com/satijalab/seurat.wrappers/tree/master/R) and named after the method (eg. `fast_mnn.R`). Developers should not modify the `.R` files of other methods, or the `internal.R`, the latter of which is maintained by the Satija Lab for [helper functions]() that we belive would be useful. Bug fixes, however, are always welcome.
+Each method and associated helper functions should be placed in a single `.R` file, including both exported and internal functions. This file should be placed in the [`R/` directory](https://github.com/satijalab/seurat.wrappers/tree/master/R) and named after the method (eg. `fast_mnn.R`). Developers should not modify the `.R` files of other methods, or the `internal.R`, the latter of which is maintained by the Satija Lab for [helper functions]() that we believe would be useful. Bug fixes, however, are always welcome.
 
 All functions should be documented using Roxygen syntax. Internal functions should omit the `'` in the comment block (eg. `#` instead of `#'`). Please be sure to include `@author`, `@references`, and `@seealso` tags to ensure proper attribution and links back to original code.
 
-We anticipate most code submitted to SeruatWrappers will be standalone functions. However, we welcome the addition of new generics and methods. New generics should have an accompanying `Seurat` and `default` (or whatever object the "default" method should run on), to allow further extendibilty by other developers (for an example, see `alra.R`).
+We anticipate most code submitted to SeruatWrappers will be standalone functions. However, we welcome the addition of new generics and methods. New generics should have an accompanying `Seurat` and `default` (or whatever object the "default" method should run on), to allow further extension by other developers (for an example, see `alra.R`).
 
 Methods for generics defined in [imported packages]() are welcome. When adding methods for an imported generics, please first have general documentation that corresponds to nothing (`NULL`). For example, in `conos.R`, we create an empty [`as.Seurat`](https://www.rdocumentation.org/packages/Seurat/versions/3.0.2/topics/as.Seurat) documentation for all `as.Seurat` methods defined in SeuratWrappers. This dummy documentation inherits parameters from the `as.Seurat` generic, sets the Rdocumentation name to something general using the `@rdname` tag, and sets the name and alias to the name of the generic function for easy searching (`?as.Seurat` will pull up both the Seurat and SeuratWrappers help pages)
 
@@ -46,7 +46,7 @@ MyFunction <- function(object, ...) {
 
 ## Dependent Packages
 
-For the most part, we encourage developers to not add dependencies to SeuratWrappers; exceptions can be made on a case-by-case basis. When adding your method, please use `CheckPackage` to ensure that your dependent packages are installed and add them to the `Suggest` field in `DESCRIPTION`. As such, when calling a function from a non-imported, non-dependent package, please use the standard `Package::function` syntax. Devlopers are welcome to use functions from imported packages, such as `Seurat`, so long as they're properly imported using the Roxygen `@importFrom` syntax.
+For the most part, we encourage developers to not add dependencies to SeuratWrappers; exceptions can be made on a case-by-case basis. When adding your method, please use `CheckPackage` to ensure that your dependent packages are installed and add them to the `Suggest` field in `DESCRIPTION`. As such, when calling a function from a non-imported, non-dependent package, please use the standard `Package::function` syntax. Developers are welcome to use functions from imported packages, such as `Seurat`, so long as they're properly imported using the Roxygen `@importFrom` syntax.
 
 ## Provided Helper Functions
 
@@ -54,7 +54,7 @@ SeuratWrappers provides a number of internal helper functions that may come in h
 
 ### `%||%`/Set If Null
 
-Reimplemtned from Hadley Wickham's answer on [StackOverflow](https://adv-r.hadley.nz/functions.html#missing-arguments), `%||%` is a binary operator that returns the value of the right-hand side if the left-hand side is `NULL`
+Reimplemented from Hadley Wickham's answer on [StackOverflow](https://adv-r.hadley.nz/functions.html#missing-arguments), `%||%` is a binary operator that returns the value of the right-hand side if the left-hand side is `NULL`
 
 ```R
 > x <- NULL
