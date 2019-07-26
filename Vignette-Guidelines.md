@@ -26,7 +26,7 @@ The website can be either the source code repository, the CRAN or Bioconductor p
 
 ### Knitr Options
 
-We generally use the following knitr options for out vignettes
+We generally use the following knitr options for our vignettes
 
 ```R
 knitr::opts_chunk$set(
@@ -41,7 +41,7 @@ Please feel free to use your own options.
 
 ## Output Formats
 
-We encourage all vignettes to output both HTML and Markdown documents. The HTML documents have nice formatting and tab support while the Markdown documents are renderable by GitHub, useful for easy browsing the `docs/` directory. We use the `html_document` output format, as we feel it looks nicer than the `html_vignette` format, and the `github_document` for Markdown to ensure it renders nicely on GitHub.
+We encourage all vignettes to output both HTML and Markdown documents. The HTML documents have nice formatting and tab support while the Markdown documents are renderable by GitHub, useful for easy browsing the `docs/` directory. We use the `html_document` output format, as we feel it looks nicer than the `html_vignette` format, and the `github_document` for Markdown to ensure it renders nicely on GitHub. Please note, for the `github_document` output format, figures are stored in `vignette_files/figure-markdown_github` directory. These figures in this directory should be committed with the vignette.
 
 To have the same Rmarkdown source knit to both formats, simply specify them in the YAML header and use `rmarkdown::render` on the command line to knit the documents
 
@@ -59,7 +59,7 @@ output:
 Rscript -e "rmarkdown::render('vignette.Rmd', output_format = 'all')"
 ```
 
-Other output formats, such as PDFs, are accepted. However, these two tend to be the most user-accessible.
+Other output formats, such as PDFs, are accepted. However, these two formats tend to be the most user-accessible.
 
 ## Example Data
 
