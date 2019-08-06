@@ -48,6 +48,8 @@ MyFunction <- function(object, ...) {
 
 For the most part, we encourage developers to not add dependencies to SeuratWrappers; exceptions can be made on a case-by-case basis. When adding your method, please use [`CheckPackage`](https://github.com/satijalab/seurat-wrappers/wiki/Code-Guidelines#checkpackage) to ensure that your dependent packages are installed and add them to the `Suggests` field in `DESCRIPTION`. As such, when calling a function from a non-imported, non-dependent package, please use the standard `package::function` syntax. Devlopers are welcome to use functions from imported packages, such as `Seurat`, so long as they're properly imported using the Roxygen `@importFrom` syntax.
 
+> Note: Please be sure to add new packages, including for vignettes, to the the `DESCRIPTION` file. For any packages hosted on GitHub, please ensure that you add the GitHub repository to the `Remotes` field; Bioconductor and CRAN packages do not need an entry in this field.
+
 ## Provided Helper Functions
 
 SeuratWrappers provides a number of internal helper functions that may come in handy. These functions are documented here:

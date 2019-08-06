@@ -8,4 +8,4 @@
 
 1. Create a vignette showcasing your method on a Seurat object using Rmarkdown. The RMD file should be placed in the [`docs/` directory](https://github.com/satijalab/seurat.wrappers/tree/master/docs). See [here](https://github.com/satijalab/seurat-wrappers/wiki/Vignette-Guidelines) for vignette guidelines
 
-1. Submit a [pull request](https://github.com/satijalab/seurat-wrappers/pulls) to the SeuratWrappers GitHub repository
+1. Submit a [pull request](https://github.com/satijalab/seurat-wrappers/pulls) to the SeuratWrappers GitHub repository. This will automatically trigger a [continuous integration build](https://github.com/satijalab/seurat-wrappers/wiki/Continuous-Integration) to ensure the vignette builds successfully

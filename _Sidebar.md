@@ -11,3 +11,6 @@
    - [Output Formats](https://github.com/satijalab/seurat-wrappers/wiki/Vignette-Guidelines#output-formats)
    [Example Data](https://github.com/satijalab/seurat-wrappers/wiki/Vignette-Guidelines#example-data)
  - [Submission Process](https://github.com/satijalab/seurat-wrappers/wiki/Submission-Process)
+ - [Automated Testing and Continuous Integration](https://github.com/satijalab/seurat-wrappers/wiki/Continuous-Integration)
+   - [Build Environment](https://github.com/satijalab/seurat-wrappers/wiki/Continuous-Integration#build-environment)
+   - [Deployment](https://github.com/satijalab/seurat-wrappers/wiki/Continuous-Integration#deployment)

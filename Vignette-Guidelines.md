@@ -4,7 +4,7 @@ All methods for SeuratWrappers must have a vignette showcasing the method's use 
 
 ## Vignette Structure and Placement
 
-All vignettes should be written in Rmarkdown and placed in the [`docs/` directory](https://github.com/satijalab/seurat.wrappers/tree/master/docs). Vignettes should showcase the method run on one or more datasets. We provide several example datasets that can be used for these vignettes. If each dataset is standalone (not dependent on analysis of another dataset), we encourage the use of [tabs](https://bookdown.org/yihui/rmarkdown/html-document.html#tabbed-sections) break up the document.
+All vignettes should be written in Rmarkdown, placed in the [`docs/` directory](https://github.com/satijalab/seurat.wrappers/tree/master/docs), and named for the method added (eg. `fast_mnn.Rmd`, which corresponds to `fast_mnn.R`). Vignettes should showcase the method run on one or more datasets. We provide several [example datasets](https://github.com/satijalab/seurat-wrappers/wiki/Vignette-Guidelines#example-data) that can be used for these vignettes. If each dataset is standalone (not dependent on analysis of another dataset), we encourage the use of [tabs](https://bookdown.org/yihui/rmarkdown/html-document.html#tabbed-sections) break up the document.
 
 ### Citation
 
