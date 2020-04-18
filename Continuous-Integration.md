@@ -6,9 +6,9 @@ SeuratWrappers uses [Microsoft's Azure Pipelines](https://dev.azure.com/seuratpa
 
 The build environment is set up as follows:
 
- - Ubuntu 16.04 Xenial Xerus
- - R 3.5
- - Seurat v3.0.2
+ - Ubuntu 18.04 Bionic Beaver
+ - R 3.6
+ - Seurat v3.1.5
 
 Other packages installed include:
  - [rmarkdown](https://cran.r-project.org/package=rmarkdown)
